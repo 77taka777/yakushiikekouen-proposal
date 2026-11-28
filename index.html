@@ -1,0 +1,52 @@
+<!doctype html>
+<html lang="ja">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#183b31">
+  <meta name="description" content="薬師池公園の活用施策を登録し、比較・評価し、段階導入と提案書にまとめる指定管理者向けの企画ワークスペース。">
+  <title>薬師池公園 活用提案</title>
+  <link rel="stylesheet" href="style.css">
+  <script defer src="seed.js"></script>
+  <script defer src="sources.js"></script>
+  <script defer src="app.js"></script>
+</head>
+<body>
+  <a class="skip" href="#main">本文へ移動</a>
+  <header class="site-header">
+    <div class="header-inner">
+      <a class="identity" href="#projects" aria-label="薬師池公園 活用提案 ホーム">
+        <span class="brand-mark" data-icon="park"></span>
+        <span><strong>薬師池公園</strong><small>活用提案ワークスペース</small></span>
+      </a>
+      <nav class="top-nav" aria-label="主要メニュー">
+        <a href="#projects" data-route="projects">施策一覧</a>
+        <a href="#compare" data-route="compare">比較・優先順位</a>
+        <a href="#roadmap" data-route="roadmap">段階導入</a>
+        <a href="#context" data-route="context">現状・課題</a>
+      </nav>
+      <a class="button small export-link" href="#proposal" data-route="proposal"><span data-icon="file"></span>提案書出力</a>
+    </div>
+  </header>
+  <main id="main" class="shell" tabindex="-1">
+    <section class="hero" id="hero" aria-labelledby="hero-title">
+      <div class="hero-content">
+        <p class="hero-label">指定管理者向け</p>
+        <h1 id="hero-title">薬師池公園の活用提案</h1>
+        <p>来園のきっかけをつくり、薬師池と西園をつなぐ。<br class="desktop-break">施策を比較し、実証から本格導入まで計画する。</p>
+        <a class="button hero-action" href="#context"><span data-icon="map"></span>現状と課題を見る</a>
+      </div>
+      <small class="hero-credit">薬師池公園のイメージ（生成画像）</small>
+    </section>
+    <section id="overview" class="overview" aria-label="検討状況"></section>
+    <section id="view" aria-live="off"></section>
+  </main>
+  <footer class="site-footer shell">
+    <div><strong>薬師池公園 活用提案</strong><p>編集内容はこのブラウザに保存されます。</p></div>
+    <div class="footer-actions"><button class="text-button" data-action="backup">データを書き出す</button><button class="text-button" data-action="import">データを読み込む</button></div>
+    <input type="file" id="import-file" accept=".json,application/json" hidden>
+  </footer>
+  <dialog id="dialog" aria-labelledby="dialog-title"></dialog>
+  <div class="toast" id="toast" role="status" aria-live="polite" hidden></div>
+</body>
+</html>
